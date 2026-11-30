@@ -12,30 +12,6 @@
       <link>https://docs.mistral.ai/getting-started/changelog</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 07:03:23 +0000</lastBuildDate>
-    <item>
-      <title>API Update - MAI-2026-003: Mistral Vibe shell permission vulnerabilities</title>
-      <link>https://docs.mistral.ai/getting-started/changelog#mai-2026-003-mistral-vibe-shell-permission-vulnerabilities</link>
-      <description>Read release note</description>
-      <guid isPermaLink="false">https://docs.mistral.ai/getting-started/changelog#mai-2026-003-mistral-vibe-shell-permission-vulnerabilities</guid>
-      <category>API Update</category>
-      <pubDate>Mon, 30 Nov 2026 07:03:23 +0000</pubDate>
-    </item>
-    <item>
-      <title>API Update - MAI-2026-002: TanStack supply chain attack affecting Mistral SDK packages</title>
-      <link>https://docs.mistral.ai/getting-started/changelog#mai-2026-002-tanstack-supply-chain-attack-affecting-mistral-sdk-packages</link>
-      <description>Read release note</description>
-      <guid isPermaLink="false">https://docs.mistral.ai/getting-started/changelog#mai-2026-002-tanstack-supply-chain-attack-affecting-mistral-sdk-packages</guid>
-      <category>API Update</category>
-      <pubDate>Mon, 30 Nov 2026 07:03:23 +0000</pubDate>
-    </item>
-    <item>
-      <title>API Update - MAI-2026-001: Mistral AI Studio API files input filtering and access restriction</title>
-      <link>https://docs.mistral.ai/getting-started/changelog#mai-2026-001-mistral-ai-studio-api-files-input-filtering-and-access-restriction</link>
-      <description>Read release note</description>
-      <guid isPermaLink="false">https://docs.mistral.ai/getting-started/changelog#mai-2026-001-mistral-ai-studio-api-files-input-filtering-and-access-restriction</guid>
-      <category>API Update</category>
-      <pubDate>Mon, 30 Nov 2026 07:03:23 +0000</pubDate>
-    </item>
+    <lastBuildDate>Mon, 30 Nov 2026 20:56:54 +0000</lastBuildDate>
   </channel>
 </rss>
