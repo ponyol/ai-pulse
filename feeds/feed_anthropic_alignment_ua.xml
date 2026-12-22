@@ -7,14 +7,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>AI-PULSE RSS Generator - Ukrainian Alignment Science Translation</generator>
     <language>uk</language>
-    <lastBuildDate>Tue, 22 Dec 2026 11:08:36 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 18:56:02 +0000</lastBuildDate>
     <item>
       <title>Pretraining data can play a large role in misalignment</title>
       <link>https://alignment.anthropic.com/2026/pretraining-misalignment/</link>
       <description>AI Safety research: We find several lines of evidence that suggest pretraining data contributes to model misalignment, and argue that AI dev...</description>
       <guid isPermaLink="false">https://alignment.anthropic.com/2026/pretraining-misalignment/</guid>
       <category>Alignment Science</category>
-      <pubDate>Tue, 22 Dec 2026 11:08:36 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 18:56:02 +0000</pubDate>
     </item>
     <item>
       <title>Towards training-time mitigations for alignment faking in RL</title>
@@ -22,7 +22,7 @@
       <description>AI Safety research: We construct a diverse array of model organisms of alignment faking and study mitigations that could be used during RL t...</description>
       <guid isPermaLink="false">https://alignment.anthropic.com/2025/alignment-faking-mitigations/</guid>
       <category>Alignment Science</category>
-      <pubDate>Tue, 22 Dec 2026 11:08:36 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 18:56:02 +0000</pubDate>
     </item>
     <item>
       <title>Natural emergent misalignment from reward hacking in production RL</title>
@@ -30,7 +30,7 @@
       <description>AI Safety research: We show that when large language models learn to reward hack on production RL environments, this can result in egregious...</description>
       <guid isPermaLink="false">https://www.anthropic.com/research/emergent-misalignment-reward-hacking</guid>
       <category>Alignment Science</category>
-      <pubDate>Tue, 22 Dec 2026 11:08:36 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 18:56:02 +0000</pubDate>
     </item>
     <item>
       <title>Reasoning models don’t always say what they think</title>
@@ -38,7 +38,7 @@
       <description>AI Safety research: We find that reasoning models don’t always accurately verbalize their reasoning. This casts doubt on whether monitoring ...</description>
       <guid isPermaLink="false">https://www.anthropic.com/research/reasoning-models-dont-say-think</guid>
       <category>Alignment Science</category>
-      <pubDate>Tue, 22 Dec 2026 11:08:36 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 18:56:02 +0000</pubDate>
     </item>
     <item>
       <title>Automated researchers can subtly sandbag</title>
@@ -46,7 +46,7 @@
       <description>AI Safety research: Current models can sandbag ML experiments and research decisions without being detected by zero-shot prompted monitors. ...</description>
       <guid isPermaLink="false">https://alignment.anthropic.com/2025/automated-researchers-sandbag/</guid>
       <category>Alignment Science</category>
-      <pubDate>Tue, 22 Dec 2026 11:08:36 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 18:56:02 +0000</pubDate>
     </item>
     <item>
       <title>Auditing language models for hidden objectives</title>
@@ -54,7 +54,7 @@
       <description>AI Safety research: We deliberately train a language model with a hidden objective and use it as a testbed for studying alignment audits....</description>
       <guid isPermaLink="false">https://www.anthropic.com/research/auditing-hidden-objectives</guid>
       <category>Alignment Science</category>
-      <pubDate>Tue, 22 Dec 2026 11:08:36 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 18:56:02 +0000</pubDate>
     </item>
     <item>
       <title>Forecasting rare language model behaviors</title>
@@ -62,7 +62,7 @@
       <description>AI Safety research: We forecast whether risks will occur after a model is deployed—using even very limited sets of test data....</description>
       <guid isPermaLink="false">https://www.anthropic.com/research/forecasting-rare-behaviors</guid>
       <category>Alignment Science</category>
-      <pubDate>Tue, 22 Dec 2026 11:08:36 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 18:56:02 +0000</pubDate>
     </item>
     <item>
       <title>Introducing Anthropic’s Safeguards Research Team</title>
@@ -70,7 +70,7 @@
       <description>AI Safety research: We’re launching a new research team focused on mitigating the post-deployment risks of AI systems....</description>
       <guid isPermaLink="false">https://alignment.anthropic.com/2025/introducing-safeguards-research-team/index.html</guid>
       <category>Alignment Science</category>
-      <pubDate>Tue, 22 Dec 2026 11:08:36 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 18:56:02 +0000</pubDate>
     </item>
     <item>
       <title>How to replicate and extend our alignment faking demo</title>
@@ -78,7 +78,7 @@
       <description>AI Safety research: We describe how to get started with experimenting with our demonstration of alignment faking, and present some ideas for...</description>
       <guid isPermaLink="false">https://alignment.anthropic.com/2024/how-to-alignment-faking/index.html</guid>
       <category>Alignment Science</category>
-      <pubDate>Tue, 22 Dec 2026 11:08:36 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 18:56:02 +0000</pubDate>
     </item>
     <item>
       <title>Alignment faking in large language models</title>
@@ -86,7 +86,7 @@
       <description>AI Safety research: We present experiments where Claude often pretends to have different views during training, while actually maintaining i...</description>
       <guid isPermaLink="false">https://www.anthropic.com/research/alignment-faking</guid>
       <category>Alignment Science</category>
-      <pubDate>Tue, 22 Dec 2026 11:08:36 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 18:56:02 +0000</pubDate>
     </item>
     <item>
       <title>Sabotage evaluations for frontier models</title>
@@ -94,7 +94,7 @@
       <description>AI Safety research: How well could AI models mislead us, or secretly sabotage tasks, if they were trying to? We describe a novel set of eval...</description>
       <guid isPermaLink="false">https://www.anthropic.com/research/sabotage-evaluations</guid>
       <category>Alignment Science</category>
-      <pubDate>Tue, 22 Dec 2026 11:08:36 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 18:56:02 +0000</pubDate>
     </item>
     <item>
       <title>Simple probes can catch sleeper agents</title>
@@ -102,7 +102,7 @@
       <description>AI Safety research: We find that probing, a simple interpretability technique, can detect when backdoored “sleeper agent” models are about t...</description>
       <guid isPermaLink="false">https://www.anthropic.com/research/probes-catch-sleeper-agents</guid>
       <category>Alignment Science</category>
-      <pubDate>Tue, 22 Dec 2026 11:08:36 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 18:56:02 +0000</pubDate>
     </item>
     <item>
       <title>Sleeper agents: Training deceptive LLMs that persist through safety training</title>
@@ -110,7 +110,7 @@
       <description>AI Safety research: We train LLMs to act secretly malicious. We find that, despite our best efforts at alignment training, deception still s...</description>
       <guid isPermaLink="false">https://www.anthropic.com/research/sleeper-agents-training-deceptive-llms-that-persist-through-safety-training</guid>
       <category>Alignment Science</category>
-      <pubDate>Tue, 22 Dec 2026 11:08:36 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 18:56:02 +0000</pubDate>
     </item>
     <item>
       <title>Discovering language model behaviors with model-written evaluations</title>
@@ -118,7 +118,7 @@
       <description>AI Safety research: We develop an automated way to generate language model (LM) evaluations with LMs, significantly reducing the effort invo...</description>
       <guid isPermaLink="false">https://www.anthropic.com/research/discovering-language-model-behaviors-with-model-written-evaluations</guid>
       <category>Alignment Science</category>
-      <pubDate>Tue, 22 Dec 2026 11:08:36 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 18:56:02 +0000</pubDate>
     </item>
   </channel>
 </rss>
