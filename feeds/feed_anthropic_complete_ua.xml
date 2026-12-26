@@ -7,14 +7,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>AI-PULSE RSS Generator - Ukrainian Complete Translation</generator>
     <language>uk</language>
-    <lastBuildDate>Fri, 25 Dec 2026 21:10:16 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 05:06:56 +0000</lastBuildDate>
     <item>
       <title>[Безпека ШІ] Pretraining data can play a large role in misalignment</title>
       <link>https://alignment.anthropic.com/2026/pretraining-misalignment/</link>
       <description>AI Safety research: We find several lines of evidence that suggest pretraining data contributes to model misalignment, and argue that AI dev... (Джерело: Alignment Science)</description>
       <guid isPermaLink="false">https://alignment.anthropic.com/2026/pretraining-misalignment/</guid>
       <category>Alignment Science</category>
-      <pubDate>Fri, 25 Dec 2026 21:10:16 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:06:56 +0000</pubDate>
     </item>
     <item>
       <title>[Безпека ШІ] Towards training-time mitigations for alignment faking in RL</title>
@@ -22,7 +22,7 @@
       <description>AI Safety research: We construct a diverse array of model organisms of alignment faking and study mitigations that could be used during RL t... (Джерело: Alignment Science)</description>
       <guid isPermaLink="false">https://alignment.anthropic.com/2025/alignment-faking-mitigations/</guid>
       <category>Alignment Science</category>
-      <pubDate>Fri, 25 Dec 2026 21:10:16 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:06:56 +0000</pubDate>
     </item>
     <item>
       <title>[Безпека ШІ] Natural emergent misalignment from reward hacking in production RL</title>
@@ -30,7 +30,7 @@
       <description>AI Safety research: We show that when large language models learn to reward hack on production RL environments, this can result in egregious... (Джерело: Alignment Science)</description>
       <guid isPermaLink="false">https://www.anthropic.com/research/emergent-misalignment-reward-hacking</guid>
       <category>Alignment Science</category>
-      <pubDate>Fri, 25 Dec 2026 21:10:16 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:06:56 +0000</pubDate>
     </item>
     <item>
       <title>[Безпека ШІ] Reasoning models don’t always say what they think</title>
@@ -38,7 +38,7 @@
       <description>AI Safety research: We find that reasoning models don’t always accurately verbalize their reasoning. This casts doubt on whether monitoring ... (Джерело: Alignment Science)</description>
       <guid isPermaLink="false">https://www.anthropic.com/research/reasoning-models-dont-say-think</guid>
       <category>Alignment Science</category>
-      <pubDate>Fri, 25 Dec 2026 21:10:16 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:06:56 +0000</pubDate>
     </item>
     <item>
       <title>[Безпека ШІ] Automated researchers can subtly sandbag</title>
@@ -46,7 +46,7 @@
       <description>AI Safety research: Current models can sandbag ML experiments and research decisions without being detected by zero-shot prompted monitors. ... (Джерело: Alignment Science)</description>
       <guid isPermaLink="false">https://alignment.anthropic.com/2025/automated-researchers-sandbag/</guid>
       <category>Alignment Science</category>
-      <pubDate>Fri, 25 Dec 2026 21:10:16 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:06:56 +0000</pubDate>
     </item>
     <item>
       <title>[Безпека ШІ] Auditing language models for hidden objectives</title>
@@ -54,7 +54,7 @@
       <description>AI Safety research: We deliberately train a language model with a hidden objective and use it as a testbed for studying alignment audits.... (Джерело: Alignment Science)</description>
       <guid isPermaLink="false">https://www.anthropic.com/research/auditing-hidden-objectives</guid>
       <category>Alignment Science</category>
-      <pubDate>Fri, 25 Dec 2026 21:10:16 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:06:56 +0000</pubDate>
     </item>
     <item>
       <title>[Безпека ШІ] Forecasting rare language model behaviors</title>
@@ -62,7 +62,7 @@
       <description>AI Safety research: We forecast whether risks will occur after a model is deployed—using even very limited sets of test data.... (Джерело: Alignment Science)</description>
       <guid isPermaLink="false">https://www.anthropic.com/research/forecasting-rare-behaviors</guid>
       <category>Alignment Science</category>
-      <pubDate>Fri, 25 Dec 2026 21:10:16 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:06:56 +0000</pubDate>
     </item>
     <item>
       <title>[Безпека ШІ] Introducing Anthropic’s Safeguards Research Team</title>
@@ -70,7 +70,7 @@
       <description>AI Safety research: We’re launching a new research team focused on mitigating the post-deployment risks of AI systems.... (Джерело: Alignment Science)</description>
       <guid isPermaLink="false">https://alignment.anthropic.com/2025/introducing-safeguards-research-team/index.html</guid>
       <category>Alignment Science</category>
-      <pubDate>Fri, 25 Dec 2026 21:10:16 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:06:56 +0000</pubDate>
     </item>
     <item>
       <title>[Безпека ШІ] How to replicate and extend our alignment faking demo</title>
@@ -78,7 +78,7 @@
       <description>AI Safety research: We describe how to get started with experimenting with our demonstration of alignment faking, and present some ideas for... (Джерело: Alignment Science)</description>
       <guid isPermaLink="false">https://alignment.anthropic.com/2024/how-to-alignment-faking/index.html</guid>
       <category>Alignment Science</category>
-      <pubDate>Fri, 25 Dec 2026 21:10:16 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:06:56 +0000</pubDate>
     </item>
     <item>
       <title>[Безпека ШІ] Alignment faking in large language models</title>
@@ -86,7 +86,7 @@
       <description>AI Safety research: We present experiments where Claude often pretends to have different views during training, while actually maintaining i... (Джерело: Alignment Science)</description>
       <guid isPermaLink="false">https://www.anthropic.com/research/alignment-faking</guid>
       <category>Alignment Science</category>
-      <pubDate>Fri, 25 Dec 2026 21:10:16 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:06:56 +0000</pubDate>
     </item>
     <item>
       <title>[Безпека ШІ] Sabotage evaluations for frontier models</title>
@@ -94,7 +94,7 @@
       <description>AI Safety research: How well could AI models mislead us, or secretly sabotage tasks, if they were trying to? We describe a novel set of eval... (Джерело: Alignment Science)</description>
       <guid isPermaLink="false">https://www.anthropic.com/research/sabotage-evaluations</guid>
       <category>Alignment Science</category>
-      <pubDate>Fri, 25 Dec 2026 21:10:16 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:06:56 +0000</pubDate>
     </item>
     <item>
       <title>[Безпека ШІ] Simple probes can catch sleeper agents</title>
@@ -102,7 +102,7 @@
       <description>AI Safety research: We find that probing, a simple interpretability technique, can detect when backdoored “sleeper agent” models are about t... (Джерело: Alignment Science)</description>
       <guid isPermaLink="false">https://www.anthropic.com/research/probes-catch-sleeper-agents</guid>
       <category>Alignment Science</category>
-      <pubDate>Fri, 25 Dec 2026 21:10:16 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:06:56 +0000</pubDate>
     </item>
     <item>
       <title>[Безпека ШІ] Sleeper agents: Training deceptive LLMs that persist through safety training</title>
@@ -110,7 +110,7 @@
       <description>AI Safety research: We train LLMs to act secretly malicious. We find that, despite our best efforts at alignment training, deception still s... (Джерело: Alignment Science)</description>
       <guid isPermaLink="false">https://www.anthropic.com/research/sleeper-agents-training-deceptive-llms-that-persist-through-safety-training</guid>
       <category>Alignment Science</category>
-      <pubDate>Fri, 25 Dec 2026 21:10:16 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:06:56 +0000</pubDate>
     </item>
     <item>
       <title>[Безпека ШІ] Discovering language model behaviors with model-written evaluations</title>
@@ -118,7 +118,7 @@
       <description>AI Safety research: We develop an automated way to generate language model (LM) evaluations with LMs, significantly reducing the effort invo... (Джерело: Alignment Science)</description>
       <guid isPermaLink="false">https://www.anthropic.com/research/discovering-language-model-behaviors-with-model-written-evaluations</guid>
       <category>Alignment Science</category>
-      <pubDate>Fri, 25 Dec 2026 21:10:16 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:06:56 +0000</pubDate>
     </item>
     <item>
       <title>[Інженерія] Migrating our Messages API to Rust</title>
@@ -126,7 +126,7 @@
       <description>Engineering insights from Anthropic: Migrating our Messages API to Rust (Джерело: Engineering)</description>
       <guid isPermaLink="false">https://www.anthropic.com/research/migrating-api-to-rust</guid>
       <category>Engineering</category>
-      <pubDate>Fri, 25 Dec 2026 21:10:16 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:06:56 +0000</pubDate>
     </item>
     <item>
       <title>[Інженерія] Redesigning source control at Anthropic</title>
@@ -134,7 +134,7 @@
       <description>Engineering insights from Anthropic: Redesigning source control at Anthropic (Джерело: Engineering)</description>
       <guid isPermaLink="false">https://www.anthropic.com/research/redesigning-source-control</guid>
       <category>Engineering</category>
-      <pubDate>Fri, 25 Dec 2026 21:10:16 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:06:56 +0000</pubDate>
     </item>
     <item>
       <title>[Інженерія] An update on recent Claude Code quality reports</title>
@@ -142,7 +142,7 @@
       <description>Engineering insights from Anthropic: An update on recent Claude Code quality reports (Джерело: Engineering)</description>
       <guid isPermaLink="false">https://www.anthropic.com/research/april-23-postmortem</guid>
       <category>Engineering</category>
-      <pubDate>Fri, 25 Dec 2026 21:10:16 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:06:56 +0000</pubDate>
     </item>
     <item>
       <title>[Інженерія] How we built Claude Code auto mode: a safer way to skip permissions</title>
@@ -150,7 +150,7 @@
       <description>Engineering insights from Anthropic: How we built Claude Code auto mode: a safer way to skip permissions (Джерело: Engineering)</description>
       <guid isPermaLink="false">https://www.anthropic.com/research/claude-code-auto-mode</guid>
       <category>Engineering</category>
-      <pubDate>Fri, 25 Dec 2026 21:10:16 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:06:56 +0000</pubDate>
     </item>
     <item>
       <title>[Інженерія] Harness design for long-running application development</title>
@@ -158,7 +158,7 @@
       <description>Engineering insights from Anthropic: Harness design for long-running application development (Джерело: Engineering)</description>
       <guid isPermaLink="false">https://www.anthropic.com/research/harness-design-long-running-apps</guid>
       <category>Engineering</category>
-      <pubDate>Fri, 25 Dec 2026 21:10:16 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:06:56 +0000</pubDate>
     </item>
     <item>
       <title>[Інженерія] Eval awareness in Claude Opus 4.6’s BrowseComp performance</title>
@@ -166,7 +166,7 @@
       <description>Engineering insights from Anthropic: Eval awareness in Claude Opus 4.6’s BrowseComp performance (Джерело: Engineering)</description>
       <guid isPermaLink="false">https://www.anthropic.com/research/eval-awareness-browsecomp</guid>
       <category>Engineering</category>
-      <pubDate>Fri, 25 Dec 2026 21:10:16 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:06:56 +0000</pubDate>
     </item>
     <item>
       <title>[Інженерія] Quantifying infrastructure noise in agentic coding evals</title>
@@ -174,7 +174,7 @@
       <description>Engineering insights from Anthropic: Quantifying infrastructure noise in agentic coding evals (Джерело: Engineering)</description>
       <guid isPermaLink="false">https://www.anthropic.com/research/infrastructure-noise</guid>
       <category>Engineering</category>
-      <pubDate>Fri, 25 Dec 2026 21:10:16 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:06:56 +0000</pubDate>
     </item>
     <item>
       <title>[Інженерія] Designing AI-resistant technical evaluations</title>
@@ -182,7 +182,7 @@
       <description>Engineering insights from Anthropic: Designing AI-resistant technical evaluations (Джерело: Engineering)</description>
       <guid isPermaLink="false">https://www.anthropic.com/research/AI-resistant-technical-evaluations</guid>
       <category>Engineering</category>
-      <pubDate>Fri, 25 Dec 2026 21:10:16 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:06:56 +0000</pubDate>
     </item>
     <item>
       <title>[Інженерія] Introducing advanced tool use on the Claude Developer Platform</title>
@@ -190,7 +190,7 @@
       <description>Engineering insights from Anthropic: Introducing advanced tool use on the Claude Developer Platform (Джерело: Engineering)</description>
       <guid isPermaLink="false">https://www.anthropic.com/research/advanced-tool-use</guid>
       <category>Engineering</category>
-      <pubDate>Fri, 25 Dec 2026 21:10:16 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:06:56 +0000</pubDate>
     </item>
     <item>
       <title>[Інженерія] Effective context engineering for AI agents</title>
@@ -198,7 +198,7 @@
       <description>Engineering insights from Anthropic: Effective context engineering for AI agents (Джерело: Engineering)</description>
       <guid isPermaLink="false">https://www.anthropic.com/research/effective-context-engineering-for-ai-agents</guid>
       <category>Engineering</category>
-      <pubDate>Fri, 25 Dec 2026 21:10:16 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:06:56 +0000</pubDate>
     </item>
     <item>
       <title>[Інженерія] Desktop Extensions: One-click MCP server installation for Claude Desktop</title>
@@ -206,7 +206,7 @@
       <description>Engineering insights from Anthropic: Desktop Extensions: One-click MCP server installation for Claude Desktop (Джерело: Engineering)</description>
       <guid isPermaLink="false">https://www.anthropic.com/research/desktop-extensions</guid>
       <category>Engineering</category>
-      <pubDate>Fri, 25 Dec 2026 21:10:16 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:06:56 +0000</pubDate>
     </item>
     <item>
       <title>[Інженерія] Frontier Red Team</title>
@@ -214,7 +214,7 @@
       <description>Engineering insights from Anthropic: Frontier Red Team (Джерело: Engineering)</description>
       <guid isPermaLink="false">https://www.anthropic.com/research/team/frontier-red-team</guid>
       <category>Engineering</category>
-      <pubDate>Fri, 25 Dec 2026 21:10:16 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:06:56 +0000</pubDate>
     </item>
     <item>
       <title>[Інженерія] Engineering</title>
@@ -222,7 +222,7 @@
       <description>Engineering insights from Anthropic: Engineering (Джерело: Engineering)</description>
       <guid isPermaLink="false">https://www.anthropic.com/engineering</guid>
       <category>Engineering</category>
-      <pubDate>Fri, 25 Dec 2026 21:10:16 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:06:56 +0000</pubDate>
     </item>
     <item>
       <title>[Новини] Introducing Claude Opus 5.6 and Claude Sonnet 5.6</title>
@@ -230,7 +230,7 @@
       <description>More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive art... (Джерело: News)</description>
       <guid isPermaLink="false">https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</guid>
       <category>News</category>
-      <pubDate>Fri, 25 Dec 2026 21:10:16 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:06:56 +0000</pubDate>
     </item>
     <item>
       <title>[Новини] Introducing Claude Conjectures</title>
@@ -238,7 +238,7 @@
       <description>Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidat... (Джерело: News)</description>
       <guid isPermaLink="false">https://www.anthropic.com/conjectures</guid>
       <category>News</category>
-      <pubDate>Fri, 25 Dec 2026 21:10:16 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:06:56 +0000</pubDate>
     </item>
     <item>
       <title>[Новини] Joint statement from Anthropic and OpenAI on recent advances in cryptography</title>
@@ -246,7 +246,7 @@
       <description>We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing... (Джерело: News)</description>
       <guid isPermaLink="false">https://www.anthropic.com/news/joint-statement-cryptography</guid>
       <category>News</category>
-      <pubDate>Fri, 25 Dec 2026 21:10:16 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:06:56 +0000</pubDate>
     </item>
     <item>
       <title>[Новини] Sharing our current approach to aligning Claude</title>
@@ -254,7 +254,7 @@
       <description>We’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describ... (Джерело: News)</description>
       <guid isPermaLink="false">https://www.anthropic.com/research/aligning-claude</guid>
       <category>News</category>
-      <pubDate>Fri, 25 Dec 2026 21:10:16 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:06:56 +0000</pubDate>
     </item>
     <item>
       <title>[Новини] Updating Claude’s constitution</title>
@@ -262,7 +262,7 @@
       <description>We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.... (Джерело: News)</description>
       <guid isPermaLink="false">https://www.anthropic.com/news/updating-claudes-constitution</guid>
       <category>News</category>
-      <pubDate>Fri, 25 Dec 2026 21:10:16 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:06:56 +0000</pubDate>
     </item>
     <item>
       <title>[Новини] The Situation Report</title>
@@ -270,7 +270,7 @@
       <description>Latest from Anthropic: The Situation Report (Джерело: News)</description>
       <guid isPermaLink="false">https://www.anthropic.com/features/ebola-response</guid>
       <category>News</category>
-      <pubDate>Fri, 25 Dec 2026 21:10:16 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:06:56 +0000</pubDate>
     </item>
     <item>
       <title>[Новини] Scenarios for our economic future</title>
@@ -278,7 +278,7 @@
       <description>Latest from Anthropic: Scenarios for our economic future (Джерело: News)</description>
       <guid isPermaLink="false">https://www.anthropic.com/institute/econ-scenarios</guid>
       <category>News</category>
-      <pubDate>Fri, 25 Dec 2026 21:10:16 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:06:56 +0000</pubDate>
     </item>
     <item>
       <title>[Новини] The making of Claude Code</title>
@@ -286,7 +286,7 @@
       <description>Latest from Anthropic: The making of Claude Code (Джерело: News)</description>
       <guid isPermaLink="false">https://www.anthropic.com/features/making-of-claude-code</guid>
       <category>News</category>
-      <pubDate>Fri, 25 Dec 2026 21:10:16 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:06:56 +0000</pubDate>
     </item>
     <item>
       <title>[Новини] Project Deal: our Claude-run marketplace experiment</title>
@@ -294,7 +294,7 @@
       <description>Latest from Anthropic: Project Deal: our Claude-run marketplace experiment (Джерело: News)</description>
       <guid isPermaLink="false">https://www.anthropic.com/features/project-deal</guid>
       <category>News</category>
-      <pubDate>Fri, 25 Dec 2026 21:10:16 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:06:56 +0000</pubDate>
     </item>
     <item>
       <title>[Новини] The first AI-planned drive on Mars</title>
@@ -302,7 +302,7 @@
       <description>Latest from Anthropic: The first AI-planned drive on Mars (Джерело: News)</description>
       <guid isPermaLink="false">https://www.anthropic.com/features/claude-on-mars</guid>
       <category>News</category>
-      <pubDate>Fri, 25 Dec 2026 21:10:16 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:06:56 +0000</pubDate>
     </item>
     <item>
       <title>[Новини] Piloting a speed limit on AI self-improvement</title>
@@ -310,7 +310,7 @@
       <description>Latest from Anthropic: Piloting a speed limit on AI self-improvement (Джерело: News)</description>
       <guid isPermaLink="false">https://www.anthropic.com/news/piloting-a-speed-limit</guid>
       <category>News</category>
-      <pubDate>Fri, 25 Dec 2026 21:10:16 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:06:56 +0000</pubDate>
     </item>
     <item>
       <title>[Новини] Expanding our safeguards on AI research</title>
@@ -318,7 +318,7 @@
       <description>Latest from Anthropic: Expanding our safeguards on AI research (Джерело: News)</description>
       <guid isPermaLink="false">https://www.anthropic.com/news/expanding-safeguards-ai-research</guid>
       <category>News</category>
-      <pubDate>Fri, 25 Dec 2026 21:10:16 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:06:56 +0000</pubDate>
     </item>
     <item>
       <title>[Новини] Advancing the Model Hardware Standard with Arm</title>
@@ -326,7 +326,7 @@
       <description>Latest from Anthropic: Advancing the Model Hardware Standard with Arm (Джерело: News)</description>
       <guid isPermaLink="false">https://www.anthropic.com/news/model-hardware-standard-arm</guid>
       <category>News</category>
-      <pubDate>Fri, 25 Dec 2026 21:10:16 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:06:56 +0000</pubDate>
     </item>
     <item>
       <title>[Новини] Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine</title>
@@ -334,7 +334,7 @@
       <description>Latest from Anthropic: Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine (Джерело: News)</description>
       <guid isPermaLink="false">https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia</guid>
       <category>News</category>
-      <pubDate>Fri, 25 Dec 2026 21:10:16 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:06:56 +0000</pubDate>
     </item>
     <item>
       <title>[Новини] principles for embedding independent evaluators in frontier AI companies</title>
@@ -342,7 +342,7 @@
       <description>Latest from Anthropic: principles for embedding independent evaluators in frontier AI companies (Джерело: News)</description>
       <guid isPermaLink="false">https://www.anthropic.com/news/policy-principles-embedded-evaluators</guid>
       <category>Policy</category>
-      <pubDate>Fri, 25 Dec 2026 21:10:16 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:06:56 +0000</pubDate>
     </item>
     <item>
       <title>[Новини] Updating the alignment and AI R&amp;D risk assessments from our August Risk Report</title>
@@ -350,7 +350,7 @@
       <description>Latest from Anthropic: Updating the alignment and AI R&amp;D risk assessments from our August Risk Report (Джерело: News)</description>
       <guid isPermaLink="false">https://www.anthropic.com/news/risk-report-updates</guid>
       <category>News</category>
-      <pubDate>Fri, 25 Dec 2026 21:10:16 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:06:56 +0000</pubDate>
     </item>
     <item>
       <title>[Новини] Joint statement on transition to post-quantum cryptography</title>
@@ -358,7 +358,7 @@
       <description>Latest from Anthropic: Joint statement on transition to post-quantum cryptography (Джерело: News)</description>
       <guid isPermaLink="false">https://www.anthropic.com/news/joint-statement-post-quantum-cryptography</guid>
       <category>News</category>
-      <pubDate>Fri, 25 Dec 2026 21:10:16 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:06:56 +0000</pubDate>
     </item>
     <item>
       <title>[Новини] Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement</title>
@@ -366,7 +366,7 @@
       <description>Latest from Anthropic: Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement (Джерело: News)</description>
       <guid isPermaLink="false">https://www.anthropic.com/news/ipo-close</guid>
       <category>News</category>
-      <pubDate>Fri, 25 Dec 2026 21:10:16 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:06:56 +0000</pubDate>
     </item>
     <item>
       <title>[Новини] Anthropic prices initial public offering</title>
@@ -374,7 +374,7 @@
       <description>Latest from Anthropic: Anthropic prices initial public offering (Джерело: News)</description>
       <guid isPermaLink="false">https://www.anthropic.com/news/anthropic-prices-initial-public-offering</guid>
       <category>News</category>
-      <pubDate>Fri, 25 Dec 2026 21:10:16 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:06:56 +0000</pubDate>
     </item>
     <item>
       <title>[Новини] Anthropic launches roadshow for proposed initial public offering</title>
@@ -382,7 +382,7 @@
       <description>Latest from Anthropic: Anthropic launches roadshow for proposed initial public offering (Джерело: News)</description>
       <guid isPermaLink="false">https://www.anthropic.com/news/roadshow-launch</guid>
       <category>News</category>
-      <pubDate>Fri, 25 Dec 2026 21:10:16 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:06:56 +0000</pubDate>
     </item>
     <item>
       <title>[Новини] Introducing Claude Fable 5.2 and Claude Mythos 5.2</title>
@@ -390,7 +390,7 @@
       <description>Latest from Anthropic: Introducing Claude Fable 5.2 and Claude Mythos 5.2 (Джерело: News)</description>
       <guid isPermaLink="false">https://www.anthropic.com/claude-fable-and-mythos-5-2</guid>
       <category>News</category>
-      <pubDate>Fri, 25 Dec 2026 21:10:16 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:06:56 +0000</pubDate>
     </item>
     <item>
       <title>[Новини] AI for Science expands to foundations and research institutions</title>
@@ -398,7 +398,7 @@
       <description>Latest from Anthropic: AI for Science expands to foundations and research institutions (Джерело: News)</description>
       <guid isPermaLink="false">https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions</guid>
       <category>News</category>
-      <pubDate>Fri, 25 Dec 2026 21:10:16 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:06:56 +0000</pubDate>
     </item>
     <item>
       <title>[Новини] Expanding our partnership with GSA to bring Claude to all levels of government</title>
@@ -406,7 +406,7 @@
       <description>Latest from Anthropic: Expanding our partnership with GSA to bring Claude to all levels of government (Джерело: News)</description>
       <guid isPermaLink="false">https://www.anthropic.com/news/expanding-partnership-gsa</guid>
       <category>News</category>
-      <pubDate>Fri, 25 Dec 2026 21:10:16 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:06:56 +0000</pubDate>
     </item>
     <item>
       <title>[Новини] Partnerships</title>
@@ -414,7 +414,7 @@
       <description>Latest from Anthropic: Partnerships (Джерело: News)</description>
       <guid isPermaLink="false">https://www.anthropic.com/news/partnerships</guid>
       <category>News</category>
-      <pubDate>Fri, 25 Dec 2026 21:10:16 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:06:56 +0000</pubDate>
     </item>
     <item>
       <title>[Новини] Anthropic files S-1 with the SEC for proposed initial public offering</title>
@@ -422,7 +422,7 @@
       <description>Latest from Anthropic: Anthropic files S-1 with the SEC for proposed initial public offering (Джерело: News)</description>
       <guid isPermaLink="false">https://www.anthropic.com/news/s1-sec</guid>
       <category>News</category>
-      <pubDate>Fri, 25 Dec 2026 21:10:16 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 05:06:56 +0000</pubDate>
     </item>
   </channel>
 </rss>
